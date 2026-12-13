@@ -1,0 +1,6 @@
+{
+  "name": "Defence Repairing Center",
+  "description": "Precision electrical repairs, copper motor rewinding, UPS & inverter diagnostics, and residential switchgear service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
